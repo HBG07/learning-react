@@ -1,10 +1,9 @@
 import React from "react";
 import "./App.css";
-import TTask from "./components/TrainingTask/TTask";
 function App() {
   return (
     <div>
-      <TTask />
+      <h1>Hello World</h1>
     </div>
   );
 }

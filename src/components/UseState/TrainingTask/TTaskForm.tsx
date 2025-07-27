@@ -10,7 +10,12 @@ function TTaskForm({ handleNewTask }: Readonly<Params>) {
   const handleChange = (event: React.ChangeEvent<HTMLInputElement>) => {
     setDescription(event.currentTarget.value);
   };
-  const handleSubmit = () => {
+  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    if (description.trim() === "") {
+      alert("Description field cannot be empty");
+      return;
+    }
     handleNewTask({
       id: Math.round(Math.random() * 100),
       description: description,
@@ -19,7 +24,7 @@ function TTaskForm({ handleNewTask }: Readonly<Params>) {
   };
 
   return (
-    <div>
+    <form onSubmit={handleSubmit}>
       <input
         className="border rounded"
         value={description}
@@ -28,11 +33,11 @@ function TTaskForm({ handleNewTask }: Readonly<Params>) {
       />
       <button
         className="bg-green-300 hover:bg-green-500 rounded shadow p-1 mx-1 cursor-pointer"
-        onClick={handleSubmit}
+        type="submit"
       >
         Add
       </button>
-    </div>
+    </form>
   );
 }
 
