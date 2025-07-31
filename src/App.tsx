@@ -1,9 +1,10 @@
 import React from "react";
 import "./App.css";
+import TodoFetch from "./components/UseEffect/Todo/TodoFetch";
 function App() {
   return (
     <div>
-      <h1>Hello World</h1>
+      <TodoFetch />
     </div>
   );
 }
