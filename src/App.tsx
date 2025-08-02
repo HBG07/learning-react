@@ -1,10 +1,10 @@
 import React from "react";
 import "./App.css";
-import MainRouter from "./router/MainRouter";
+import TaskRouter from "./router/TaskRouter";
 function App() {
   return (
     <div>
-      <MainRouter />
+      <TaskRouter />
     </div>
   );
 }
