@@ -1,10 +1,10 @@
 import React from "react";
 import "./App.css";
-import TodoFetch from "./components/UseEffect/Todo/TodoFetch";
+import MainRouter from "./router/MainRouter";
 function App() {
   return (
     <div>
-      <TodoFetch />
+      <MainRouter />
     </div>
   );
 }
