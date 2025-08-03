@@ -1,12 +1,7 @@
 import React from "react";
 import "./App.css";
-import TaskRouter from "./router/TaskRouter";
 function App() {
-  return (
-    <div>
-      <TaskRouter />
-    </div>
-  );
+  return <div>Basic task done</div>;
 }
 
 export default App;
