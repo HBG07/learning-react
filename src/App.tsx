@@ -1,9 +1,14 @@
 import React from "react";
 import "./App.css";
-import UseCallbackValue from "./components/useCallback/UseCallbackValue";
+import ThemeProvider from "./Context/ThemeProvider";
+import ContextHomeComponent from "./components/ContextHomeComponent";
 
 function App() {
-  return <UseCallbackValue />;
+  return (
+    <ThemeProvider>
+      <ContextHomeComponent />
+    </ThemeProvider>
+  );
 }
 
 export default App;
